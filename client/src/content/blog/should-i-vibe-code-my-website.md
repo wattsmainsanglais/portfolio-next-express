@@ -32,4 +32,6 @@ And then there's the law. As soon as your site collects personal data, even thro
 
 So that's my honest take. Go back to my two questions at the start. If you want a brochure site to show off your business, go for it, vibe code it, it's a great way to learn. But if your site needs to handle customer data, payments or user accounts, get someone alongside you who understands what the agent is writing. AI is a brilliant tool. It isn't a developer.
 
+Read next: [Can I have a website without a monthly subscription?](https://www.awattsdev.eu/en/blog/website-without-monthly-subscription)
+
 *Andrew Watts, web developer based in Nouvelle-Aquitaine, France.*

@@ -32,4 +32,6 @@ Et il y a la loi. Dès que votre site collecte des données personnelles, même 
 
 Donc, voilà mon avis honnête. Revenez à mes deux questions du début. Si vous voulez un site vitrine pour présenter votre activité, allez-y, vibe-codez, c'est une très bonne façon d'apprendre. Mais si votre site doit gérer des données clients, des paiements ou des comptes utilisateurs, faites-vous accompagner par quelqu'un qui comprend ce que l'agent écrit. L'IA est un outil formidable. Ce n'est pas un développeur.
 
+À lire aussi : [Peut-on avoir un site internet sans abonnement ?](https://www.awattsdev.eu/fr/blog/website-without-monthly-subscription)
+
 *Andrew Watts, développeur web basé en Nouvelle-Aquitaine, France.*

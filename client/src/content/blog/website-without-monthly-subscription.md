@@ -29,3 +29,5 @@ One honest note about "free". Your domain still renews every year, and if you wa
 Whichever way you go, there's one question worth asking before you pay anyone anything: if I stop paying, what do I keep? Is the domain registered in my name? Do I have the code, or at least my content, in a form I can take somewhere else? With a site you've had built and hosted in your own accounts, the answer is everything. With a builder subscription, the answer is usually nothing, and you start again.
 
 So yes, you can have a website without a monthly subscription, and for a lot of small businesses it's the better choice. If your site needs to manage bookings, customer accounts or store your customers' data, a monthly fee makes sense, as long as you know what it's paying for and you still own what you've paid to build. If you're not sure which one you need, [ask me](https://www.awattsdev.eu/en/contact) and I'll tell you honestly.
+
+Read next: [Should I vibe code my website?](https://www.awattsdev.eu/en/blog/should-i-vibe-code-my-website)

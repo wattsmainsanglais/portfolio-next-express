@@ -85,6 +85,9 @@ export default async function WebsitesPage({ params }) {
             <Link href={`/${locale}/blog/should-i-get-a-wordpress-website`} className="text-xl text-brand-700 dark:text-brand-300 hover:underline underline-offset-4">
               {t('vsLink')} →
             </Link>
+            <Link href={`/${locale}/blog/website-without-monthly-subscription`} className="block mt-3 text-xl text-brand-700 dark:text-brand-300 hover:underline underline-offset-4">
+              {t('vsLink2')} →
+            </Link>
           </div>
           <div className="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/80 dark:bg-white/5 p-8 md:p-10 flex flex-col justify-center">
             <h2 className="text-3xl md:text-4xl font-light text-slate-900 dark:text-white text-center">{t('darkModeHeading')}</h2>

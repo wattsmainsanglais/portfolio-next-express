@@ -189,7 +189,7 @@
     },
     "WebsitesPage": {
         "metaTitle": "Création de Site Internet à Civray & Sud Vienne | awattsdev",
-        "metaDescription": "Site internet codé sur mesure dès 650 €, en ligne en 10 jours. Bilingue, hébergement gratuit, et tout vous appartient. Civray, Sud Vienne, Nord Charente.",
+        "metaDescription": "Site internet codé sur mesure dès 650 €, en ligne en 10 jours. Bilingue, sans abonnement obligatoire, et tout vous appartient. Civray, Sud Vienne, Nord Charente.",
         "eyebrow": "Création de site internet",
         "h1": "Un site internet sur mesure, qui vous appartient",
         "intro": "Pour les artisans, commerçants et indépendants de Civray, du Sud Vienne et du Nord Charente. Un site professionnel codé à la main, bilingue si vous le souhaitez, en ligne en 10 jours.",
@@ -226,6 +226,7 @@
         "vsHeading": "Pourquoi pas Wix ou WordPress ?",
         "vsText": "Avec un constructeur de sites, vous payez chaque mois sans jamais posséder votre site, et vous le construisez vous-même. Ici, vous payez une fois, quelqu'un s'en occupe pour vous, et tout reste à votre nom.",
         "vsLink": "Lire l'article : dois-je choisir WordPress ?",
+        "vsLink2": "Lire l'article : peut-on avoir un site internet sans abonnement ?",
         "darkModeHeading": "Mode clair, mode sombre",
         "faq": [
             {
