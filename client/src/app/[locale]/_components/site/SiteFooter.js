@@ -4,13 +4,16 @@ import { FaFacebookSquare, FaInstagram, FaLinkedinIn, FaGithub, FaGoogle, FaMedi
 import { href } from '@/lib/routes'
 import FooterLogo from '../FooterLogo'
 
+// Google Business Profile share link (opens the profile with reviews)
+const GBP_URL = 'https://share.google/Zm3CJg8OzUp53mclh'
+
 const SOCIALS = [
   { label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61553113778974', Icon: FaFacebookSquare },
   { label: 'Instagram', url: 'https://www.instagram.com/awattsdev/', Icon: FaInstagram },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/andrew-watts-9a7145269/', Icon: FaLinkedinIn },
   { label: 'GitHub', url: 'https://github.com/wattsmainsanglais', Icon: FaGithub },
   { label: 'Medium', url: 'https://medium.com/@awattsdev', Icon: FaMedium },
-  { label: 'Google Business Profile', url: 'https://share.google/PQF5jxwFMfsScMlvu', Icon: FaGoogle },
+  { label: 'Google Business Profile', url: GBP_URL, Icon: FaGoogle },
 ]
 
 // Name / area / phone kept identical to the Google Business Profile (no street
@@ -63,6 +66,10 @@ export default function SiteFooter({ locale }) {
             <span>Civray (86400), Vienne</span>
             <a href="tel:+33782950483" className={linkClass}>07 82 95 04 83</a>
             <a href="mailto:awattsdev@gmail.com" className={linkClass}>awattsdev@gmail.com</a>
+            <a href={GBP_URL} target="_blank" rel="noopener noreferrer" className={`${linkClass} inline-flex items-center gap-2`}>
+              <FaGoogle size={18} aria-hidden="true" />
+              {t('googleReviews')}
+            </a>
             <span className="text-base">SIRET 819 960 766 00031</span>
           </address>
         </div>
