@@ -4,17 +4,17 @@
 
 ## Services
 
-- **Custom Web Applications & SaaS**: Web applications, ecommerce platforms and SaaS products built around how a business actually works. Admin dashboards, payments (PayPal, Stripe), multi-language storefronts, integrations with existing tools. Built with Next.js, React, Go and PostgreSQL. The client owns the code. Quoted per project. https://www.awattsdev.eu/fr/applications-web
+- [Custom Web Applications & SaaS](https://www.awattsdev.eu/fr/applications-web): Web applications, ecommerce platforms and SaaS products built around how a business actually works. Admin dashboards, payments (PayPal, Stripe), multi-language storefronts, integrations with existing tools. Built with Next.js, React, Go and PostgreSQL. The client owns the code. Quoted per project.
 - **AI Integration & Automation**: AI features and automation built into business tools: document processing, drafting, data extraction and workflow automation. Quoted per project.
-- **Websites**: Custom-coded professional websites for small businesses from €650. Small sites are a one-off payment with free hosting on the client's own account; bigger sites (shop, bookings, client area) come with a monthly plan. Bilingual English/French. Delivered in 10 days from content receipt. https://www.awattsdev.eu/fr/creation-site-internet
-- **AI Workshops**: 60-minute hands-on Claude AI workshop for small business owners. €50 per person. https://www.awattsdev.eu/fr/atelier-ia
-- **IT Support**: Home visits around Civray or remote help, for households and businesses, in English or French. Hardware, software, email and network. €40/hour, no contracts. https://www.awattsdev.eu/fr/depannage-informatique
+- [Websites](https://www.awattsdev.eu/fr/creation-site-internet): Custom-coded professional websites for small businesses from €650. Small sites are a one-off payment with free hosting on the client's own account; bigger sites (shop, bookings, client area) come with a monthly plan. Bilingual English/French. Delivered in 10 days from content receipt.
+- [AI Workshops](https://www.awattsdev.eu/fr/atelier-ia): 60-minute hands-on Claude AI workshop for small business owners. €50 per person.
+- [IT Support](https://www.awattsdev.eu/fr/depannage-informatique): Home visits around Civray or remote help, for households and businesses, in English or French. Hardware, software, email and network. €40/hour, no contracts.
 
 ## Work
 
 - SiliconSoup: custom online shop replacing WooCommerce, with admin dashboard, product options, PayPal checkout and verified reviews (Go + Vite).
 - Gard'Apis: ecommerce store for a French beekeeping brand, 6 languages, hosted for around €13/month.
-- einvoicer: SaaS for EU-compliant e-invoicing (Factur-X, Peppol BIS 3.0), integrated with the French Super PDP network. Videos: https://www.youtube.com/@einvoicer
+- einvoicer: SaaS for EU-compliant e-invoicing (Factur-X, Peppol BIS 3.0), integrated with the French Super PDP network. [Videos on YouTube](https://www.youtube.com/@einvoicer)
 
 ## Location & Service Areas
 
@@ -23,15 +23,15 @@ Based in Civray (Vienne 86), Nouvelle-Aquitaine, France. Home visits around Civr
 ## Contact
 
 - Email: awattsdev@gmail.com
-- Website: https://www.awattsdev.eu
+- [Website](https://www.awattsdev.eu)
 - Phone: 07 82 95 04 83
-- Facebook: https://www.facebook.com/profile.php?id=61553113778974
-- Instagram: https://www.instagram.com/awattsdev/
-- LinkedIn: https://www.linkedin.com/in/andrew-watts-9a7145269/
-- GitHub: https://github.com/wattsmainsanglais
-- Malt: https://www.malt.fr/profile/andrewwatts
-- Medium: https://medium.com/@awattsdev
-- Google Business Profile: https://www.google.com/search?kgmid=/g/11ywh_k1hn
+- [Facebook](https://www.facebook.com/profile.php?id=61553113778974)
+- [Instagram](https://www.instagram.com/awattsdev/)
+- [LinkedIn](https://www.linkedin.com/in/andrew-watts-9a7145269/)
+- [GitHub](https://github.com/wattsmainsanglais)
+- [Malt](https://www.malt.fr/profile/andrewwatts)
+- [Medium](https://medium.com/@awattsdev)
+- [Google Business Profile](https://www.google.com/search?kgmid=/g/11ywh_k1hn)
 
 ## Key Facts
 
